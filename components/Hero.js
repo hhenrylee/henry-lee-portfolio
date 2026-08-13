@@ -14,11 +14,13 @@ export default function Hero() {
       />
 
       <div className="relative mx-auto flex max-w-5xl flex-col gap-6 px-6 py-28 md:py-36">
-        <p className="text-sm font-medium uppercase tracking-[0.2em] text-opium-light">
-          Product Manager in the Making
-        </p>
-        <h1 className="font-heading max-w-3xl text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
-          Hi, I&apos;m Henry Lee.
+        <h1 className="max-w-3xl leading-tight tracking-tight">
+          <span className="font-hand block text-3xl font-semibold text-opium-light md:text-4xl">
+            Hey, I&apos;m
+          </span>
+          <span className="font-heading block text-4xl font-semibold md:text-6xl">
+            Henry Lee.
+          </span>
         </h1>
         <p className="max-w-2xl text-lg text-white/75 md:text-xl">
           I turn messy user problems into products people actually want &mdash;
