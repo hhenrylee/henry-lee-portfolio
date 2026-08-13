@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Henry Lee — Portfolio
 
-## Getting Started
+Personal portfolio site built with Next.js (App Router), React, and Tailwind CSS.
 
-First, run the development server:
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/page.js` — assembles the homepage from the section components
+- `app/layout.js` — root layout, fonts, page metadata (title/description for SEO)
+- `app/globals.css` — color theme (navy + amber) and global styles
+- `components/` — one file per section: `Nav`, `Hero`, `About`, `Experience`, `Projects`, `Skills`, `Contact`, `Footer`
 
-## Learn More
+## Before you deploy
 
-To learn more about Next.js, take a look at the following resources:
+1. **Add your resume PDF.** Drop your resume file into `public/` and name it
+   `HenryLee_Resume.pdf` (or update the `href` in `components/Nav.js` and
+   `components/Contact.js` to match whatever filename you use).
+2. **Add a photo (optional).** The hero currently has no headshot. If you want
+   one, drop an image into `public/` and render it with `next/image` in
+   `components/Hero.js`.
+3. **Update content as your resume changes** — experience, projects, and
+   skills are plain data arrays at the top of each component file in
+   `components/`, so no HTML digging required to edit copy.
+4. **Favicon** — replace `app/favicon.ico` with your own if you'd like.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploying
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The easiest option is [Vercel](https://vercel.com/new) (made by the Next.js
+team, free for personal sites):
 
-## Deploy on Vercel
+1. Push this project to a GitHub repo.
+2. Go to [vercel.com/new](https://vercel.com/new), import the repo, and click Deploy.
+3. Vercel will give you a live URL (e.g. `henrylee.vercel.app`), and you can
+   attach a custom domain later if you want one.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Every time you push to the repo's main branch afterward, Vercel redeploys
+automatically.
