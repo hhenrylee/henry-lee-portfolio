@@ -2,17 +2,18 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Light theme — cool blue-gray, reachable via the theme toggle. */
+/* Light theme — cream paper, reachable via the theme toggle. --card is a
+   lighter cream than --background so cards still lift off the page. */
 :root {
-  --background: #f5f8fd;
-  --foreground: #14203a;
+  --background: #f9f4e8;
+  --foreground: #17233c;
   --navy: #0d1b33;
   --navy-light: #1e3660;
   --opium: #2f5fa8;
   --opium-light: #7ba3de;
-  --muted: #5b6b85;
-  --border: #dbe3ef;
-  --card: #ffffff;
+  --muted: #6a6455;
+  --border: #e6dcc8;
+  --card: #fffdf7;
   --ink: var(--navy);
 }
 

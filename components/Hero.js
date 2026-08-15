@@ -22,14 +22,14 @@ export default function Hero() {
               Hey, I&apos;m
             </span>
             <span className="font-heading block text-4xl font-semibold md:text-6xl">
-              Henry Lee.
+              Henry Lee
             </span>
           </h1>
           <p className="text-lg text-white/75 md:text-xl">
-            I turn messy user problems into products people actually want
-            &mdash; currently studying Business Information Management &amp;
-            Data Science at UC Irvine, and interning as a Product Manager at{" "}
-            <span className="text-white">OneStream Software</span>.
+            Aspiring Product Manager who builds products, for the people.
+            I love finding solutions to pre-existing problems and creating innovative
+            ideas that I can turn to reality through data-informed decisions, user
+            research, and execution.
           </p>
 
           <div className="mt-4 flex flex-wrap gap-4">
