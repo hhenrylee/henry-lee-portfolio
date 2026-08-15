@@ -42,35 +42,26 @@ export default function Nav() {
           HL
         </a>
 
-        <ul className="hidden items-center gap-8 text-sm font-medium text-foreground/80 md:flex">
-          {LINKS.map((link) => {
-            const isActive = activeId === link.href.slice(1);
-            return (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className={`transition-colors hover:text-opium ${
-                    isActive ? "text-opium" : ""
-                  }`}
-                >
-                  {link.label}
-                </a>
-              </li>
-            );
-          })}
-        </ul>
+        <div className="flex items-center gap-6">
+          <ul className="hidden items-center gap-8 text-sm font-medium text-foreground/80 md:flex">
+            {LINKS.map((link) => {
+              const isActive = activeId === link.href.slice(1);
+              return (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    className={`transition-colors hover:text-opium ${
+                      isActive ? "text-opium" : ""
+                    }`}
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
 
-        <div className="flex items-center gap-2">
           <ThemeToggle />
-
-          <a
-            href="/HenryLee_Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden rounded-full border border-ink px-4 py-1.5 text-sm font-medium text-ink transition-colors hover:bg-navy hover:text-white md:inline-block"
-          >
-            Resume
-          </a>
 
           <button
             type="button"
@@ -100,16 +91,6 @@ export default function Nav() {
                 </a>
               </li>
             ))}
-            <li>
-              <a
-                href="/HenryLee_Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block rounded-full border border-ink px-4 py-1.5 text-ink"
-              >
-                Resume
-              </a>
-            </li>
           </ul>
         </div>
       )}
