@@ -16,19 +16,20 @@
   --ink: var(--navy);
 }
 
-/* Navy theme — the site default. --navy stays deeper than --background so the
-   Hero and Footer panels still read as distinct surfaces against the page. */
+/* Dark theme — the site default. Black surfaces, restored to their original
+   values, with the blue accent kept on top. --navy is the Hero/Footer panel
+   color and stays a deep blue so those blocks read against the black page. */
 .dark {
-  --background: #101f3a;
-  --foreground: #e6edf9;
-  --navy: #0a1830;
-  --navy-light: #1b3157;
+  --background: #110d0c;
+  --foreground: #ece5e2;
+  --navy: #0a1424;
+  --navy-light: #16294b;
   --opium: #7aa9f0;
   --opium-light: #a9c8f8;
-  --muted: #9aabc6;
-  --border: #27395a;
-  --card: #17294a;
-  --ink: #eff4ff;
+  --muted: #a89b98;
+  --border: #2f2523;
+  --card: #1c1615;
+  --ink: #f0e8e5;
 }
 
 @theme inline {
