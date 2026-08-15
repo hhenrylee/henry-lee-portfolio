@@ -1,13 +1,13 @@
 import Reveal from "@/components/Reveal";
 
 const INTERESTS = [
-  "Volleyball",
-  "Ice Hockey",
-  "Fashion",
-  "Traveling",
-  "Concerts",
-  "Short Films",
-  "Escape Rooms",
+  { emoji: "🏐", label: "Volleyball" },
+  { emoji: "🏒", label: "Ice Hockey" },
+  { emoji: "🕶️", label: "Fashion" },
+  { emoji: "🏞️", label: "Traveling" },
+  { emoji: "🎤", label: "Concerts" },
+  { emoji: "🎬", label: "Short Films" },
+  { emoji: "🧩", label: "Escape Rooms" },
 ];
 
 export default function About() {
@@ -25,24 +25,21 @@ export default function About() {
 
         <Reveal className="space-y-5 text-base leading-relaxed text-foreground/80">
           <p>
-            I&apos;m a rising junior at the{" "}
+            I&apos;m a rising senior at the{" "}
             <span className="font-medium text-foreground">
               University of California, Irvine
             </span>
-            , pursuing a B.S. in Business Information Management and a B.S.
-            in Data Science (expected June 2027). I like sitting at the
+            , pursuing a double major in Business Information Management and 
+            Data Science (expected June 2027). I like sitting at the
             intersection of the two &mdash; using data to understand people,
             and using product thinking to actually build something for them.
           </p>
           <p>
             Over the past three years I&apos;ve moved through product,
-            program, and project management roles at companies ranging from
-            an early-stage social app to a global software company, picking
-            up the same lesson everywhere: good products come from listening
-            closely, then shipping something small and useful. Relevant
-            coursework includes Human-Computer Interaction, Statistical
-            Methods for Data Analysis, Management Information Systems,
-            Project Management, and Information Retrieval (AI/LLMs).
+            program, and project management roles at companies and worked
+            with many types of people through my projects and involvements, 
+            picking up the same lesson everywhere: good products come from
+            listening closely, then shipping something small and useful.
           </p>
           <p>
             Outside of class and work, you&apos;ll find me on a volleyball
@@ -53,10 +50,13 @@ export default function About() {
           <div className="flex flex-wrap gap-2 pt-2">
             {INTERESTS.map((interest) => (
               <span
-                key={interest}
+                key={interest.label}
                 className="rounded-full border border-border bg-card px-3 py-1 text-sm text-foreground/70"
               >
-                {interest}
+                <span aria-hidden className="mr-1.5">
+                  {interest.emoji}
+                </span>
+                {interest.label}
               </span>
             ))}
           </div>
