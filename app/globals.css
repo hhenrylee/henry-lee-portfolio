@@ -2,26 +2,33 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Light theme — cool blue-gray, reachable via the theme toggle. */
 :root {
-  --background: #faf8f6;
-  --foreground: #1a1412;
-  --navy: #14100f;
-  --navy-light: #2a201e;
-  --opium: #8e6f70;
-  --opium-light: #c9a9aa;
-  --muted: #6b5f5d;
-  --border: #e6dfdb;
+  --background: #f5f8fd;
+  --foreground: #14203a;
+  --navy: #0d1b33;
+  --navy-light: #1e3660;
+  --opium: #2f5fa8;
+  --opium-light: #7ba3de;
+  --muted: #5b6b85;
+  --border: #dbe3ef;
   --card: #ffffff;
   --ink: var(--navy);
 }
 
+/* Navy theme — the site default. --navy stays deeper than --background so the
+   Hero and Footer panels still read as distinct surfaces against the page. */
 .dark {
-  --background: #110d0c;
-  --foreground: #ece5e2;
-  --muted: #a89b98;
-  --border: #2f2523;
-  --card: #1c1615;
-  --ink: #f0e8e5;
+  --background: #101f3a;
+  --foreground: #e6edf9;
+  --navy: #0a1830;
+  --navy-light: #1b3157;
+  --opium: #7aa9f0;
+  --opium-light: #a9c8f8;
+  --muted: #9aabc6;
+  --border: #27395a;
+  --card: #17294a;
+  --ink: #eff4ff;
 }
 
 @theme inline {

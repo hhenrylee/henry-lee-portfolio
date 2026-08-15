@@ -77,7 +77,7 @@ export default function Projects() {
               <ul className="mt-4 space-y-2 text-sm leading-relaxed text-foreground/80">
                 {project.bullets.map((bullet, i) => (
                   <li key={i} className="flex gap-2">
-                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-navy" />
+                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-opium" />
                     <span>{bullet}</span>
                   </li>
                 ))}

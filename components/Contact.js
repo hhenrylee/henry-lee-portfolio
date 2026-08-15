@@ -21,7 +21,7 @@ export default function Contact() {
       <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
         <a
           href="mailto:awzhenry0823@gmail.com"
-          className="rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white ring-1 ring-white/0 transition-colors hover:bg-navy-light dark:ring-white/10"
+          className="rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy-light dark:bg-opium dark:text-navy dark:hover:bg-opium-light"
         >
           Say Hello
         </a>
