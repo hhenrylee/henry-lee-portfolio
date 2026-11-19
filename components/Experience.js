@@ -34,7 +34,7 @@ const EXPERIENCE = [
   },
   {
     company: "UC Irvine Alumni Association",
-    logo: "/logos/uci.png",
+    logo: "/logos/uciaa_logo.jpeg",
     role: "Program Management Intern",
     dates: "June 2024 – Present",
     location: "Irvine, CA",
