@@ -1,9 +1,13 @@
+import Image from "next/image";
+
 import Reveal from "@/components/Reveal";
 
 const PROJECTS = [
   {
     name: "Straddled: Poker Tracker",
     role: "Product Manager",
+    href: "https://straddled.app",
+    preview: "/straddled-preview.png",
     dates: "Feb 2026 – June 2026",
     tags: ["Product Strategy", "UX Research", "A/B Testing"],
     description:
@@ -101,6 +105,55 @@ export default function Projects() {
                   </p>
                 </div>
               </div>
+
+              {project.href && (
+                <div className="mt-auto border-t border-border pt-4">
+                  <p className="text-xs font-semibold uppercase tracking-[0.15em] text-muted">
+                    View Website
+                  </p>
+
+                  {project.preview && (
+                    <a
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      tabIndex={-1}
+                      aria-hidden
+                      className="mt-3 block overflow-hidden rounded-lg border border-border shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md"
+                    >
+                      <Image
+                        src={project.preview}
+                        alt=""
+                        width={1600}
+                        height={1000}
+                        sizes="(min-width: 768px) 45vw, 90vw"
+                        className="h-auto w-full"
+                      />
+                    </a>
+                  )}
+
+                  <a
+                    href={project.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-opium underline-offset-4 transition-colors hover:underline"
+                  >
+                    {project.href.replace(/^https?:\/\//, "")}
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="h-3.5 w-3.5"
+                      aria-hidden
+                    >
+                      <path d="M7 17 17 7M9 7h8v8" />
+                    </svg>
+                  </a>
+                </div>
+              )}
             </article>
           </Reveal>
         ))}

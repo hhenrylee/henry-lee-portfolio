@@ -47,6 +47,7 @@
   --font-sans: var(--font-inter);
   --font-hand: var(--font-caveat);
   --font-heading: var(--font-space-grotesk);
+  --font-mark: var(--font-crimson-pro);
 }
 
 body {

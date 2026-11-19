@@ -5,7 +5,7 @@ const EXPERIENCE = [
     company: "OneStream Software",
     logo: "/logos/onestream.png",
     role: "Product Management Intern",
-    dates: "June 2026 – Present",
+    dates: "June 2026 – August 2026",
     location: "Remote",
     current: true,
     bullets: [
@@ -61,8 +61,8 @@ const EXPERIENCE = [
   },
 ];
 
-const NOTE_COLORS = ["#FFF3B0", "#FFD6E8", "#CDEFFF", "#D8F5D0"];
-const ROTATIONS = [-2, 1.5, -2.5, 2];
+const NOTE_BG = "#ffffff";
+const ROTATIONS = [-1, 0.75, -1.25, 1];
 const TAPE_ROTATIONS = [-6, 5, -4, 6];
 
 export default function Experience() {
@@ -76,9 +76,8 @@ export default function Experience() {
           Where I&apos;ve worked
         </h2>
 
-        <ol className="mt-14 grid gap-10 sm:grid-cols-2">
+        <ol className="mt-14 grid gap-10">
           {EXPERIENCE.map((job, i) => {
-            const bg = NOTE_COLORS[i % NOTE_COLORS.length];
             const rot = ROTATIONS[i % ROTATIONS.length];
             const tapeRot = TAPE_ROTATIONS[i % TAPE_ROTATIONS.length];
             return (
@@ -86,21 +85,20 @@ export default function Experience() {
                 as="li"
                 key={job.company}
                 delay={i * 100}
-                className={i % 2 === 1 ? "sm:mt-8" : ""}
               >
                 <div
-                  style={{ "--rot": `${rot}deg`, backgroundColor: bg }}
+                  style={{ "--rot": `${rot}deg`, backgroundColor: NOTE_BG }}
                   className="relative rounded-sm p-6 pt-8 shadow-lg [transform:rotate(var(--rot))] transition-transform duration-300 hover:[transform:rotate(0deg)_scale(1.03)] hover:shadow-2xl"
                 >
                   <span
                     aria-hidden
                     style={{ "--tape-rot": `${tapeRot}deg` }}
-                    className="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 rounded-sm bg-white/70 shadow-sm ring-1 ring-black/5 [transform:translateX(-50%)_rotate(var(--tape-rot))]"
+                    className="absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 rounded-sm bg-neutral-200/70 shadow-sm ring-1 ring-black/5 [transform:translateX(-50%)_rotate(var(--tape-rot))]"
                   />
 
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-white p-1.5 shadow-sm">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-white p-1.5 shadow-sm ring-1 ring-black/5">
                         <img
                           src={job.logo}
                           alt={`${job.company} logo`}
@@ -116,10 +114,14 @@ export default function Experience() {
                         </p>
                       </div>
                     </div>
+
+                    <span className="shrink-0 whitespace-nowrap pt-0.5 text-right text-xs font-medium text-neutral-600">
+                      {job.dates}
+                    </span>
                   </div>
 
                   <p className="mt-1 text-xs text-neutral-600">
-                    {job.dates} &middot; {job.location}
+                    {job.location}
                   </p>
 
                   <ul className="mt-4 space-y-2 text-[14px] leading-relaxed text-neutral-800">

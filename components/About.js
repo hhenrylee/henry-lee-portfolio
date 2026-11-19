@@ -25,12 +25,10 @@ export default function About() {
 
         <Reveal className="space-y-5 text-base leading-relaxed text-foreground/80">
           <p>
-            I&apos;m a rising senior at the{" "}
-            <span className="font-medium text-foreground">
-              University of California, Irvine
-            </span>
-            , pursuing a double major in Business Information Management and 
-            Data Science (expected June 2027). I like sitting at the
+            I&apos;m a senior at the
+            University of California, Irvine, pursuing a double major 
+            in Business Information Management and 
+            Data Science, graduating in 2027. I like sitting at the
             intersection of the two &mdash; using data to understand people,
             and using product thinking to actually build something for them.
           </p>
@@ -43,7 +41,7 @@ export default function About() {
           </p>
           <p>
             Outside of class and work, you&apos;ll find me on a volleyball
-            court, at the rink, chasing down a good escape room, or planning
+            court or ice rink, strumming the guitar, chasing down a good escape room, or planning
             the next trip.
           </p>
 

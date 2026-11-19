@@ -38,7 +38,7 @@ export default function Nav() {
         <a
           href="#top"
           aria-label="Back to top"
-          className="text-lg font-semibold tracking-tight text-ink transition-colors hover:text-opium"
+          className="font-mark text-2xl font-semibold tracking-tight text-ink transition-colors hover:text-opium"
         >
           HL
         </a>

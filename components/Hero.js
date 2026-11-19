@@ -21,7 +21,7 @@ export default function Hero() {
             <span className="font-hand block text-3xl font-semibold text-opium-light md:text-4xl">
               Hey, I&apos;m
             </span>
-            <span className="font-heading block text-4xl font-semibold md:text-6xl">
+            <span className="font-mark block text-5xl font-semibold md:text-7xl">
               Henry Lee
             </span>
           </h1>
@@ -41,8 +41,21 @@ export default function Hero() {
             </a>
             <a
               href="#contact"
-              className="rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-white hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-white hover:bg-white/10"
             >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-4 w-4"
+                aria-hidden
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m2 7 10 6 10-6" />
+              </svg>
               Get In Touch
             </a>
           </div>

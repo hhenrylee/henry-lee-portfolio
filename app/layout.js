@@ -1,4 +1,4 @@
-import { Inter, Caveat, Space_Grotesk } from "next/font/google";
+import { Inter, Caveat, Space_Grotesk, Crimson_Pro } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -16,6 +16,12 @@ const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
   subsets: ["latin"],
   weight: ["500", "600", "700"],
+});
+
+const crimsonPro = Crimson_Pro({
+  variable: "--font-crimson-pro",
+  subsets: ["latin"],
+  weight: ["600", "700"],
 });
 
 export const metadata = {
@@ -39,7 +45,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${caveat.variable} ${spaceGrotesk.variable} h-full antialiased`}
+      className={`${inter.variable} ${caveat.variable} ${spaceGrotesk.variable} ${crimsonPro.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>
